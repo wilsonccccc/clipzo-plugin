@@ -1,4 +1,6 @@
 # CLIPZO
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-3am-si-clipzo-plugin-10445230/badge.svg)](https://www.tensorblock.co/mcp/servers/github-3am-si-clipzo-plugin-10445230)
+
 
 52 video styles for Shorts, Reels and TikTok. Ask your AI agent for a video, and CLIPZO's styles write, animate, voice
 and render it on your own computer: app launches, explainers, story cartoons, trailers, charts, festive greetings and
